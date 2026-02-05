@@ -1,0 +1,120 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+body {
+  padding: 30px 30px;
+  background-color: hsl(217, 54%, 11%);
+}
+.card {
+  background-color: hsl(216, 50%, 16%);
+  padding: 20px;
+  border-radius: 12px;
+}
+.sec-1 {
+  position: relative;
+  cursor: pointer;
+}
+.img-1 {
+  width: 100%;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.img-2 {
+  width: 100%;
+  height: 99%;
+  background-color: hsl(178, 100%, 50%);
+  text-align: center;
+  border-radius: 12px;
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  z-index: 1;
+}
+.imgs {
+  margin-top: 40%;
+  position: absolute;
+  opacity: 0;
+  left: 42%;
+  z-index: 1;
+}
+.sec-1:hover .img-2 {
+  opacity: 0.4;
+}
+.sec-1:hover .imgs {
+  opacity: 1;
+}
+
+h4 {
+  color: hsl(178, 100%, 50%);
+}
+h2 {
+  color: white;
+  margin: 15px 0px;
+  cursor: pointer;
+}
+.con-2 p {
+  line-height: 1.5;
+  color: hsl(215, 51%, 70%);
+}
+.eth_amt,
+.eth,
+footer {
+  display: flex;
+  align-items: center;
+}
+.eth_amt {
+  gap: 6px;
+}
+.eth {
+  justify-content: space-between;
+  margin: 10px 0px 15px;
+}
+footer {
+  gap: 10px;
+  padding: 15px 0px;
+  border-top: 1px solid hsl(215, 51%, 70%);
+}
+footer img {
+  width: 13%;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+footer p {
+  color: hsl(215, 51%, 70%);
+}
+footer p b {
+  color: white;
+  cursor: pointer;
+}
+footer p b:hover,
+h2:hover {
+  color: hsl(178, 100%, 50%);
+}
+@media (min-width: 768px) {
+  .card {
+    max-width: 47%;
+  }
+  body {
+    display: flex;
+    justify-content: center;
+  }
+  h2 {
+    font-size: 25px;
+  }
+  h4 {
+    font-size: 21px;
+  }
+  p {
+    font-size: 20px;
+  }
+  .imgs {
+    margin-top: 44%;
+    left: 43%;
+  }
+}
+@media (min-width: 1024px){
+  .card{
+    max-width: 25%;
+  }
+}
